@@ -1,0 +1,18 @@
+[OK] Unicité des débits
+    TX-101 : un débit, ligne 2
+    TX-102 : un débit, ligne 4
+[OK] Rattachement du journal aux demandes
+    ligne 2 TRANSFER_COMMITTED : TX-101 tentative 1
+    ligne 4 TRANSFER_COMMITTED : TX-102 tentative 1
+    ligne 5 RETRY_HIT : TX-101 tentative 2
+[OK] Exactitude des soldes
+    recalcul depuis A=100 B=50 C=40 : A=70 B=60 C=60
+    state.json : A=70 B=60 C=60
+[OK] Conservation du total
+    total initial 190, total final 190
+[OK] Refus des identifiants réutilisés
+    aucun identifiant réutilisé avec d'autres données
+[AUDIT] Demandes sans réponse
+    TX-101 tentative 1, sans réponse : virement confirmé ligne 2, soldes A=70 B=80
+    TX-101 relancé, ligne(s) 5 : résultat enregistré renvoyé, aucun débit
+Résultat : conforme

@@ -1,0 +1,4 @@
+{"seq": 1, "at": "2026-12-27T20:07:45.399735+00:00", "event": "INIT", "accounts": {"A": 100, "B": 50}}
+{"seq": 2, "at": "2026-12-27T20:07:45.401097+00:00", "event": "TRANSFER_COMMITTED", "tx_id": "TX-201", "source": "A", "destination": "B", "amount": 30, "attempt": 1, "result": {"status": "OK", "tx_id": "TX-201", "balances": {"A": 70, "B": 80}}}
+{"seq": 3, "at": "2026-12-27T20:07:45.459169+00:00", "event": "RECOVERY", "state_seq": 1, "restored": ["TX-201"]}
+{"seq": 4, "at": "2026-12-27T20:07:45.460958+00:00", "event": "RETRY_HIT", "tx_id": "TX-201", "source": "A", "destination": "B", "amount": 30, "attempt": 2, "original_seq": 2}

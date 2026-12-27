@@ -1,0 +1,15 @@
+[OK] Unicité des débits
+    TX-201 : un débit, ligne 2
+[OK] Rattachement du journal aux demandes
+    ligne 2 TRANSFER_COMMITTED : TX-201 tentative 1
+[OK] Exactitude des soldes
+    recalcul depuis A=100 B=50 : A=70 B=80
+    state.json A=100 B=50 : un virement de retard, à rejouer au redémarrage
+[OK] Conservation du total
+    total initial 150, total final 150
+[OK] Refus des identifiants réutilisés
+    aucun identifiant réutilisé avec d'autres données
+[AUDIT] Demandes sans réponse
+    TX-201 tentative 1, sans réponse : virement confirmé ligne 2, soldes A=70 B=80
+    TX-201 pas encore relancé : le virement est déjà effectif
+Résultat : conforme

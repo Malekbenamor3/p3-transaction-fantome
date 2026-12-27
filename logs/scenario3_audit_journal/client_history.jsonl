@@ -1,0 +1,4 @@
+{"sent_at": "2026-12-27T20:07:45.400693+00:00", "cmd": "TRANSFER", "tx_id": "TX-201", "source": "A", "destination": "B", "amount": 30, "attempt": 1, "outcome": "NO_RESPONSE_OR_TIMEOUT", "response": null, "ended_at": "2026-12-27T20:07:45.402155+00:00"}
+{"sent_at": "2026-12-27T20:07:45.460025+00:00", "cmd": "BALANCES", "outcome": "RESPONSE", "response": {"status": "OK", "balances": {"A": 70, "B": 80}}, "ended_at": "2026-12-27T20:07:45.460530+00:00"}
+{"sent_at": "2026-12-27T20:07:45.460639+00:00", "cmd": "TRANSFER", "tx_id": "TX-201", "source": "A", "destination": "B", "amount": 30, "attempt": 2, "outcome": "RESPONSE", "response": {"status": "OK", "tx_id": "TX-201", "balances": {"A": 70, "B": 80}, "replayed": true}, "ended_at": "2026-12-27T20:07:45.461185+00:00"}
+{"sent_at": "2026-12-27T20:07:45.461296+00:00", "cmd": "BALANCES", "outcome": "RESPONSE", "response": {"status": "OK", "balances": {"A": 70, "B": 80}}, "ended_at": "2026-12-27T20:07:45.461618+00:00"}
